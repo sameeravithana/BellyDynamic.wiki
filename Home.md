@@ -3,10 +3,10 @@ Welcome to the BellyDynamic wiki!
 ![BellyDynamic Logo](https://github.com/SamTube405/BellyDynamic/blob/master/bellydynamic-logo.png)
 
 
-1. [[What Is BellyDynamic?|#what]]
-2. [[What Is BellyDynamic For?|#purpose]]
-3. [[What Design Principles Underlie BellyDynamic?|#design]]
-4. [[How Does BellyDynamic Accomplish Its Goals?|#work]]
+1. [What is BellyDynamic?](https://github.com/SamTube405/BellyDynamic/wiki#what-is-bellydynamic)
+2. [What Is BellyDynamic For?](https://github.com/SamTube405/BellyDynamic/wiki#what-is-bellydynamic-for)
+3. [What Design Principles Underlie BellyDynamic?](https://github.com/SamTube405/BellyDynamic/wiki#what-design-principles-underlie-bellyynamic)
+4. [How Does BellyDynamic Accomplish Its Goals?](https://github.com/SamTube405/BellyDynamic/wiki#how-does-bellydynamic-accomplish-its-goals)
 
 # What Is BellyDynamic
 BellyDynamic is a framework to capture graph objects with an user defined schema. It can handle static and dynamic graphs in a multi-graph format, while it allows to have both node and edge labels. Further, a basic query platform has been integrated with [Snap python](https://github.com/snap-stanford/snap-python).
