@@ -5,7 +5,7 @@ Welcome to the BellyDynamic wiki!
 
 1. [What is BellyDynamic?](https://github.com/SamTube405/BellyDynamic/wiki#what-is-bellydynamic)
 2. [What Is BellyDynamic For?](https://github.com/SamTube405/BellyDynamic/wiki#what-is-bellydynamic-for)
-3. [What Design Principles Underlie BellyDynamic?](https://github.com/SamTube405/BellyDynamic/wiki#what-design-principles-underlie-bellyynamic)
+3. [What Design Principles Underlie BellyDynamic?](https://github.com/SamTube405/BellyDynamic/wiki#what-design-principles-underlie-bellydynamic)
 4. [How Does BellyDynamic Accomplish Its Goals?](https://github.com/SamTube405/BellyDynamic/wiki#how-does-bellydynamic-accomplish-its-goals)
 
 # What Is BellyDynamic
