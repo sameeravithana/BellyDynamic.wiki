@@ -1,6 +1,8 @@
 # Git clone
 `
 git clone https://github.com/scorelab/BellyDynamic.git
+
+***
 cd BellyDynamic
 `
 
