@@ -13,26 +13,24 @@ tar zxvf snap-3.0.2-3.0-centos6.5-x64-py2.6.tar.gz
 
 cd snap-3.0.2-3.0-centos6.5-x64-py2.6
 
-sudo python setup.py install
+sudo python setup.py install & cd ..
 
-cp snap.py ../bellydynamic-adv/
+cp snap-3.0.2-3.0-centos6.5-x64-py2.6/snap.py ./bellydynamic-adv/
 
-cp _snap.so ../bellydynamic-adv/
+cp snap-3.0.2-3.0-centos6.5-x64-py2.6/_snap.so ./bellydynamic-adv/
 
-chmod +x ../bellydynamic-adv/snap.py
+chmod +x ./bellydynamic-adv/snap.py
 
-chmod +x ../bellydynamic-adv/_snap.so
+chmod +x ./bellydynamic-adv/_snap.so
 ```
 
 # Load CollegeMsg dataset
 ```
-cd ../bellydynamic-adv/
-
-python SchemaGraph.py
+python ./bellydynamic-adv/SchemaGraph.py
 ```
 
 # Load Steam Sweden dataset
 ```
-python SwedenGraph.py
+python ./bellydynamic-adv/SwedenGraph.py
 ```
 
