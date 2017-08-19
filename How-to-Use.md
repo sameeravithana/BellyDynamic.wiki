@@ -1,7 +1,10 @@
 ## Data Format
-Here is a sample data file describing the players at Steam Sweden community. Edges represent the interactions of players, and the annotated node labels explain whether they are identified as cheater (C) or non-cheater (NC) with the associated timestamp of appearance. 
+Here is a sample data file describing the players at Steam Sweden community. Edges represent the interactions of players, and the annotated node labels explain whether they are identified as cheater (C) or non-cheater (NC).
+Format: 
+`
+<Node1 Label> <Node1 Id> <Node2 Label> <Node2 Id>
+`
 
-Format: <Node1 Label> <Node1 Id> <Node2 Label> <Node2 Id>
 ```
 NC 3162595 NC 4053086
 NC 3307239 NC 4244268
