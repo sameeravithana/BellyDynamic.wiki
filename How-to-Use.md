@@ -30,7 +30,7 @@ NC 2804813 NC 5234940
 ```
 
 ## Query Class
-```
+```python
 if __name__ == '__main__':
     context = snap.TTableContext() 
 
