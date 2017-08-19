@@ -29,7 +29,7 @@ NC 870511 NC 2676192
 NC 2804813 NC 5234940
 ```
 
-## Query Class
+## Query Class: using Snap Tables
 ```python
 if __name__ == '__main__':
     context = snap.TTableContext() 
@@ -52,7 +52,7 @@ if __name__ == '__main__':
     dstnodeattrv = snap.TStrV()
     dstnodeattrv.Add("dstId")
 
-    # net will be an object of type snap.PNEANet
+    # G will be an object of type snap.PNEANet
     G = snap.ToNetwork(snap.PNEANet, table, "srcId", "dstId", srcnodeattrv, dstnodeattrv, edgeattrv, snap.aaFirst)
 
     graph = MG.MultiGraph()
@@ -79,4 +79,37 @@ if __name__ == '__main__':
     structure = structure.Structure(G, graphName)
 
     structure.genGraphInfo()
+```
+
+## Query Class: using Panda dataframe
+```python
+if __name__ == '__main__':
+    graph = MG.MultiGraph()
+    G = graph.getGraph()
+
+    ## Node level attributes
+    NodeA = NodeA.NodeAttribute(G)
+
+    ## Edge level attributes
+    EdgeA = EdgeA.EdgeAttribute(G)
+
+    df = pd.read_csv(filename, sep=' ')
+
+    ##### init edge attributes
+    attribute_type = 1
+    attribute_name = "timestamp"
+
+    for row in df.itertuples():
+        index, srcLabel, srcId, dstLabel, dstId = row
+        EId = index
+        graph.addNode(int(srcId))
+        graph.addNode(int(dstId))
+        graph.addEdge(srcId, dstId, EId)
+        EAttr = srcLabel + dstLabel
+        EdgeA.setEdgeAttribute(EId, attribute_type, attribute_name, EAttr)
+
+    graph.walkNodes()
+    graph.walkEdges()
+
+    EdgeA.walkGraphEdgeAttributes(attribute_type, attribute_name)
 ```
