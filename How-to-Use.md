@@ -97,7 +97,7 @@ if __name__ == '__main__':
 
     ##### init edge attributes
     attribute_type = 1
-    attribute_name = "timestamp"
+    attribute_name = "cheater_label"
 
     for row in df.itertuples():
         index, srcLabel, srcId, dstLabel, dstId = row
@@ -105,7 +105,7 @@ if __name__ == '__main__':
         graph.addNode(int(srcId))
         graph.addNode(int(dstId))
         graph.addEdge(srcId, dstId, EId)
-        EAttr = srcLabel + dstLabel
+        EAttr = srcLabel + "_" + dstLabel
         EdgeA.setEdgeAttribute(EId, attribute_type, attribute_name, EAttr)
 
     graph.walkNodes()
